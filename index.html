@@ -10,17 +10,18 @@
       --pln-dark: #003865;
       --pln-cyan: #00a2e8;
       --pln-yellow: #ffd100;
-      --bg: #f3f6fa;
+      --bg: #f1f5f9;
       --card: #ffffff;
       --text: #1e293b;
       --muted: #64748b;
-      --border: #e2e8f0;
+      --border: #cbd5e1;
       --danger: #dc2626;
       --danger-bg: #fef2f2;
       --success: #16a34a;
       --success-bg: #f0fdf4;
       --warning: #d97706;
       --warning-bg: #fffbeb;
+      --purple: #9333ea;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
@@ -30,14 +31,14 @@
     header {
       background: linear-gradient(135deg, var(--pln-dark), var(--pln-blue));
       color: #fff;
-      padding: 16px 24px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+      padding: 14px 24px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
       position: sticky;
       top: 0;
       z-index: 100;
     }
     .header-inner {
-      max-width: 1280px;
+      max-width: 1360px;
       margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
@@ -53,9 +54,8 @@
       padding: 6px 10px;
       border-radius: 6px;
       font-size: 14px;
-      letter-spacing: 0.5px;
     }
-    .brand h1 { font-size: 18px; font-weight: 700; }
+    .brand h1 { font-size: 17px; font-weight: 700; letter-spacing: 0.3px; }
     .brand p { font-size: 12px; opacity: 0.85; }
 
     /* Navigation Tabs */
@@ -65,17 +65,12 @@
       padding: 0 24px;
       overflow-x: auto;
     }
-    .nav-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-      display: flex;
-      gap: 8px;
-    }
+    .nav-inner { max-width: 1360px; margin: 0 auto; display: flex; gap: 4px; }
     .tab-btn {
       background: none;
       border: none;
-      padding: 14px 18px;
-      font-size: 14px;
+      padding: 13px 16px;
+      font-size: 13.5px;
       font-weight: 600;
       color: var(--muted);
       cursor: pointer;
@@ -84,50 +79,51 @@
       transition: all 0.2s;
     }
     .tab-btn:hover { color: var(--pln-blue); }
-    .tab-btn.active {
-      color: var(--pln-blue);
-      border-bottom-color: var(--pln-blue);
-    }
+    .tab-btn.active { color: var(--pln-blue); border-bottom-color: var(--pln-blue); }
 
     /* Main Container */
-    main { max-width: 1280px; margin: 24px auto; padding: 0 20px 48px; }
+    main { max-width: 1360px; margin: 20px auto; padding: 0 20px 48px; }
     .tab-content { display: none; }
     .tab-content.active { display: block; animation: fadeIn 0.2s ease-in; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
     /* Grid & Cards */
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 20px; margin-bottom: 24px; }
+    .grid-5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 18px; margin-bottom: 20px; }
     .card {
       background: var(--card);
-      border: 1px solid var(--border);
+      border: 1px solid #e2e8f0;
       border-radius: 10px;
-      padding: 20px;
+      padding: 18px;
       box-shadow: 0 1px 3px rgba(0,0,0,0.04);
     }
-    .card h2 { font-size: 16px; font-weight: 700; color: var(--pln-dark); margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; }
-    .kpi-title { font-size: 12px; text-transform: uppercase; color: var(--muted); font-weight: 600; letter-spacing: 0.4px; }
-    .kpi-value { font-size: 28px; font-weight: 800; color: var(--pln-blue); margin: 6px 0 2px; }
+    .card h2 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--pln-dark);
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .kpi-title { font-size: 11.5px; text-transform: uppercase; color: var(--muted); font-weight: 700; letter-spacing: 0.4px; }
+    .kpi-value { font-size: 26px; font-weight: 800; color: var(--pln-blue); margin: 4px 0 2px; }
     .kpi-sub { font-size: 12px; color: var(--muted); }
 
     /* Bar Chart CSS */
-    .bar-row { margin-bottom: 12px; }
-    .bar-label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-bottom: 4px; }
-    .bar-track { background: #e2e8f0; height: 10px; border-radius: 99px; overflow: hidden; }
+    .bar-row { margin-bottom: 11px; }
+    .bar-label { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 600; margin-bottom: 4px; }
+    .bar-track { background: #e2e8f0; height: 9px; border-radius: 99px; overflow: hidden; }
     .bar-fill { height: 100%; background: var(--pln-blue); border-radius: 99px; transition: width 0.4s ease; }
 
     /* Controls & Forms */
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 16px;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .filters { display: flex; flex-wrap: wrap; gap: 10px; flex: 1; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; align-items: center; justify-content: space-between; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; flex: 1; }
     input, select, textarea {
-      padding: 9px 12px;
+      padding: 8px 11px;
       border: 1px solid var(--border);
       border-radius: 7px;
       font-size: 13px;
@@ -136,51 +132,43 @@
     }
     input:focus, select:focus, textarea:focus { outline: 2px solid var(--pln-cyan); border-color: transparent; }
     .btn {
-      padding: 9px 14px;
+      padding: 8px 13px;
       border-radius: 7px;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       border: none;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      transition: opacity 0.2s;
+      gap: 5px;
     }
-    .btn:hover { opacity: 0.9; }
+    .btn:hover { opacity: 0.92; }
     .btn-primary { background: var(--pln-blue); color: #fff; }
     .btn-secondary { background: #e2e8f0; color: var(--text); }
     .btn-success { background: var(--success); color: #fff; }
     .btn-danger { background: var(--danger); color: #fff; }
-    .btn-sm { padding: 5px 9px; font-size: 12px; }
+    .btn-sm { padding: 4px 8px; font-size: 11.5px; }
 
     /* Tables */
-    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
-    table { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; }
-    th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--border); }
-    th { background: #f8fafc; font-weight: 700; color: var(--pln-dark); white-space: nowrap; }
-    tr:hover td { background: #f8fafc; }
+    .table-wrap { overflow-x: auto; border: 1px solid #e2e8f0; border-radius: 8px; max-height: 600px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; background: #fff; }
+    th, td { padding: 9px 11px; text-align: left; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    th { background: var(--pln-dark); color: #fff; font-weight: 600; white-space: nowrap; position: sticky; top: 0; z-index: 10; }
+    tr:nth-child(even) td { background: #f8fafc; }
+    tr:hover td { background: #eef6ff; }
 
     /* Badges */
-    .badge {
-      display: inline-block;
-      padding: 3px 8px;
-      border-radius: 99px;
-      font-size: 11px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; white-space: nowrap; }
     .badge-open { background: var(--danger-bg); color: var(--danger); border: 1px solid #fecaca; }
     .badge-close { background: var(--success-bg); color: var(--success); border: 1px solid #bbf7d0; }
     .badge-info { background: #e0f2fe; color: #0369a1; }
     .badge-warn { background: var(--warning-bg); color: var(--warning); }
+    .badge-purple { background: #f3e8ff; color: var(--purple); }
 
-    /* Form Grid */
+    /* Form Grid & Modal */
     .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 14px; }
     .form-group { display: flex; flex-direction: column; gap: 4px; }
     .form-group label { font-size: 12px; font-weight: 600; color: var(--muted); }
-
-    /* Modal */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -199,16 +187,24 @@
       width: 100%;
       max-height: 90vh;
       overflow-y: auto;
-      padding: 24px;
-      box-shadow: 0 20px 25px -5px rgba(0,0,0,0.2);
+      padding: 22px;
+      box-shadow: 0 20px 25px -5px rgba(0,0,0,0.25);
     }
 
+    /* SLD Container */
+    .sld-wrap {
+      overflow-x: auto;
+      background: #e6f3f8;
+      border: 1px solid #bae6fd;
+      border-radius: 10px;
+      padding: 16px;
+    }
     pre.wa-preview {
-      background: #f1f5f9;
-      padding: 14px;
+      background: #f8fafc;
+      padding: 12px;
       border-radius: 8px;
       font-family: Consolas, monospace;
-      font-size: 12.5px;
+      font-size: 12px;
       white-space: pre-wrap;
       border: 1px solid var(--border);
       margin-top: 10px;
@@ -227,169 +223,380 @@
       </div>
     </div>
     <div style="font-size: 12px; text-align: right;">
-      <div><strong>Wilayah Kerja:</strong> SKW &bull; BKY &bull; SBS &bull; SGR &bull; PLTU3 &bull; IPP</div>
-      <div style="opacity: 0.85;">Mode Penyimpanan: Local Browser (GitHub Pages Ready)</div>
+      <div><strong>Update Data:</strong> Desember 2026 (55 Gangguan Line &bull; 4 Trafo &bull; 11 Anomali PMO)</div>
+      <div style="opacity: 0.85;">Penyimpanan Lokal Browser &bull; Siap Deploy GitHub Pages</div>
     </div>
   </div>
 </header>
 
 <nav>
   <div class="nav-inner">
-    <button class="tab-btn active" onclick="switchTab('dashboard', this)">📊 Dashboard & Statistik</button>
-    <button class="tab-btn" onclick="switchTab('gangguan', this)">⚡ Log Gangguan Ruas & Penyebab</button>
-    <button class="tab-btn" onclick="switchTab('database', this)">🗄️ Database Ruas & Relai</button>
-    <button class="tab-btn" onclick="switchTab('toolkit', this)">🛠️ Kalkulator Uji & Generator WA</button>
+    <button class="tab-btn active" onclick="switchTab('dashboard', this)">📊 Dashboard & Aset Proteksi</button>
+    <button class="tab-btn" onclick="switchTab('bayline', this)">⚡ Gangguan Bay Line (55)</button>
+    <button class="tab-btn" onclick="switchTab('baytrafo', this)">🔌 Gangguan Bay Trafo (4)</button>
+    <button class="tab-btn" onclick="switchTab('pmo', this)">🛠️ Monitoring Anomali PMO (11)</button>
+    <button class="tab-btn" onclick="switchTab('sld', this)">🗺️ SLD & Setting Auto Reclose</button>
+    <button class="tab-btn" onclick="switchTab('toolkit', this)">🧮 Kalkulator Uji & WA</button>
   </div>
 </nav>
 
 <main>
-  <!-- TAB 1: DASHBOARD -->
+  <!-- TAB 1: DASHBOARD & ASET PROTEKSI -->
   <section id="tab-dashboard" class="tab-content active">
-    <div class="grid-4" id="kpi-container"></div>
+    <div class="card" style="margin-bottom: 20px;">
+      <h2>
+        <span>Populasi Aset Relai Proteksi ULTG Singkawang</span>
+        <button class="btn btn-secondary btn-sm" onclick="resetAllData()">🔄 Reset ke Data Master 2026</button>
+      </h2>
+      <div class="grid-5" style="margin-bottom: 0;">
+        <div class="card" style="background:#f8fafc;">
+          <div class="kpi-title">Line Current Differential</div>
+          <div class="kpi-value">24 <span style="font-size:14px;font-weight:600;">unit</span></div>
+          <div class="kpi-sub">16 MiCOM P543 &bull; 4 NR PCS-931 &bull; 2 ABB RED670</div>
+        </div>
+        <div class="card" style="background:#f8fafc;">
+          <div class="kpi-title">Relay Distance (21)</div>
+          <div class="kpi-value">6 <span style="font-size:14px;font-weight:600;">unit</span></div>
+          <div class="kpi-sub">4 NR PCS-902 &bull; 2 Siemens 7SA522</div>
+        </div>
+        <div class="card" style="background:#f8fafc;">
+          <div class="kpi-title">OCR / GFR Bay Line</div>
+          <div class="kpi-value">24 <span style="font-size:14px;font-weight:600;">unit</span></div>
+          <div class="kpi-sub">Terpasang pada seluruh bay penghantar</div>
+        </div>
+        <div class="card" style="background:#f8fafc;">
+          <div class="kpi-title">MPU Bay Trafo</div>
+          <div class="kpi-value">15 <span style="font-size:14px;font-weight:600;">unit</span></div>
+          <div class="kpi-sub">Main Protection Unit Transformator</div>
+        </div>
+        <div class="card" style="background:#f8fafc;">
+          <div class="kpi-title">BPU Bay Trafo</div>
+          <div class="kpi-value">15 <span style="font-size:14px;font-weight:600;">unit</span></div>
+          <div class="kpi-sub">Backup Protection Unit Transformator</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-4" id="kpi-gangguan-summary"></div>
 
     <div class="grid-2">
       <div class="card">
-        <h2>Proporsi Penyebab Gangguan</h2>
+        <h2>Statistik Penyebab Gangguan Bay Line (2026)</h2>
         <div id="chart-penyebab"></div>
       </div>
       <div class="card">
-        <h2>Ruas dengan Frekuensi Gangguan Tertinggi</h2>
+        <h2>Frekuensi Gangguan Per Ruas Penghantar (2026)</h2>
         <div id="chart-ruas"></div>
       </div>
     </div>
 
     <div class="card">
-      <h2>
-        <span>Tindak Lanjut Gangguan Berstatus OPEN</span>
-        <button class="btn btn-primary btn-sm" onclick="switchTab('gangguan', document.querySelectorAll('.tab-btn')[1])">Lihat Semua Log &rarr;</button>
-      </h2>
-      <div class="table-wrap">
+      <h2>Item Status OPEN (Gangguan Bay Line & Anomali PMO)</h2>
+      <div class="table-wrap" style="max-height: 320px;">
         <table>
           <thead>
             <tr>
-              <th>Tanggal</th>
-              <th>Ruas / Bay</th>
-              <th>Fasa & Arus</th>
-              <th>Penyebab</th>
+              <th>Kategori</th>
+              <th>Tanggal / Lokasi</th>
+              <th>Deskripsi / Indikasi</th>
               <th>Tindak Lanjut</th>
+              <th>PIC</th>
               <th>Status</th>
             </tr>
           </thead>
-          <tbody id="open-faults-body"></tbody>
+          <tbody id="open-items-body"></tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <!-- TAB 2: LOG GANGGUAN -->
-  <section id="tab-gangguan" class="tab-content">
-    <div class="card" style="margin-bottom: 20px;">
-      <h2>
-        <span>Riwayat Gangguan Per Ruas & Penyebab</span>
-        <div style="display:flex; gap:8px;">
-          <button class="btn btn-secondary btn-sm" onclick="exportFaultsCSV()">⬇️ Export CSV</button>
-          <button class="btn btn-primary btn-sm" onclick="openFaultModal()">+ Tambah Data Gangguan</button>
-        </div>
-      </h2>
-
-      <div class="toolbar">
-        <div class="filters">
-          <input type="text" id="filter-fault-search" placeholder="Cari ruas, relai, atau catatan..." oninput="renderFaults()" style="min-width: 220px;" />
-          <select id="filter-fault-ruas" onchange="renderFaults()">
-            <option value="">Semua Ruas / Bay</option>
-          </select>
-          <select id="filter-fault-cause" onchange="renderFaults()">
-            <option value="">Semua Penyebab</option>
-            <option value="Petir">Petir</option>
-            <option value="Layang-layang">Layang-layang</option>
-            <option value="Pohon / Tanam Tumbuh">Pohon / Tanam Tumbuh</option>
-            <option value="Gangguan Penyulang / Koordinasi">Gangguan Penyulang / Koordinasi</option>
-            <option value="Anomali Peralatan / Sekunder">Anomali Peralatan / Sekunder</option>
-          </select>
-          <select id="filter-fault-status" onchange="renderFaults()">
-            <option value="">Semua Status</option>
-            <option value="OPEN">OPEN</option>
-            <option value="CLOSE">CLOSE</option>
-          </select>
-        </div>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Tanggal & Jam</th>
-              <th>Ruas / Bay</th>
-              <th>Fasa</th>
-              <th>Relai Kerja & Indikasi</th>
-              <th>Lokasi (km)</th>
-              <th>Penyebab</th>
-              <th>Tindak Lanjut</th>
-              <th>Status</th>
-              <th>Aksi</th>
-            </tr>
-          </thead>
-          <tbody id="faults-table-body"></tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- TAB 3: DATABASE RUAS -->
-  <section id="tab-database" class="tab-content">
+  <!-- TAB 2: GANGGUAN BAY LINE -->
+  <section id="tab-bayline" class="tab-content">
     <div class="card">
       <h2>
-        <span>Database Parameter Saluran & Relai Proteksi</span>
+        <span>Monitoring Tindak Lanjut Gangguan Bay Line (Tahun 2026)</span>
         <div style="display:flex; gap:8px;">
-          <button class="btn btn-secondary btn-sm" onclick="resetDefaultData()">🔄 Reset Preset</button>
-          <button class="btn btn-secondary btn-sm" onclick="exportLinesCSV()">⬇️ Export CSV</button>
-          <button class="btn btn-primary btn-sm" onclick="openLineModal()">+ Tambah Ruas</button>
+          <button class="btn btn-secondary btn-sm" onclick="exportLineFaultsCSV()">⬇️ Export CSV</button>
+          <button class="btn btn-primary btn-sm" onclick="openLineFaultModal()">+ Tambah Gangguan Line</button>
         </div>
       </h2>
 
       <div class="toolbar">
         <div class="filters">
-          <input type="text" id="filter-line-search" placeholder="Cari penghantar atau tipe relai..." oninput="renderLines()" style="min-width: 240px;" />
-          <select id="filter-line-gi" onchange="renderLines()">
-            <option value="">Semua Gardu Induk</option>
-            <option value="GI Singkawang">GI Singkawang</option>
-            <option value="GI Bengkayang">GI Bengkayang</option>
-            <option value="GITET Bengkayang">GITET Bengkayang</option>
-            <option value="GI Sambas">GI Sambas</option>
-            <option value="GI Senggiring">GI Senggiring</option>
-            <option value="GI PLTU3">GI PLTU3</option>
-            <option value="GIS PLTU IPP">GIS PLTU IPP</option>
+          <input type="text" id="fl-search" placeholder="Cari ruas, fasa, tower, PIC..." oninput="renderLineFaults()" style="min-width: 220px;" />
+          <select id="fl-ruas" onchange="renderLineFaults()">
+            <option value="">Semua Bay Line</option>
+          </select>
+          <select id="fl-penyebab" onchange="renderLineFaults()">
+            <option value="">Semua Penyebab</option>
+            <option value="Layangan">Layangan</option>
+            <option value="Petir">Petir</option>
+            <option value="Alat/isolator breakdown">Alat/isolator breakdown</option>
+            <option value="Alat">Alat</option>
+          </select>
+          <select id="fl-status" onchange="renderLineFaults()">
+            <option value="">Semua Status</option>
+            <option value="Close">Close</option>
+            <option value="Open">Open</option>
           </select>
         </div>
+        <div id="fl-count-label" style="font-size:12.5px; font-weight:600; color:var(--muted);"></div>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>GI Pangkal</th>
-              <th>Penghantar / Ruas</th>
-              <th>Tegangan</th>
-              <th>Panjang (km)</th>
-              <th>Rasio CT / CVT</th>
-              <th>Z1 (&Omega;/km)</th>
-              <th>Relai Main 1 (87L/21)</th>
-              <th>Relai Main 2 / Backup</th>
+              <th>No</th>
+              <th>Tanggal</th>
+              <th>Bay Line</th>
+              <th>Indikasi</th>
+              <th>Tindak Lanjut Gangguan</th>
+              <th>Target</th>
+              <th>Penyebab</th>
+              <th>PIC</th>
+              <th>Status</th>
               <th>Aksi</th>
             </tr>
           </thead>
-          <tbody id="lines-table-body"></tbody>
+          <tbody id="line-faults-body"></tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <!-- TAB 4: TOOLKIT & GENERATOR WA -->
+  <!-- TAB 3: GANGGUAN BAY TRAFO -->
+  <section id="tab-baytrafo" class="tab-content">
+    <div class="card">
+      <h2>
+        <span>Monitoring Tindak Lanjut Gangguan Bay Trafo (Tahun 2026)</span>
+        <button class="btn btn-primary btn-sm" onclick="openTrafoModal()">+ Tambah Gangguan Trafo</button>
+      </h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Tanggal</th>
+              <th>Bay Trafo</th>
+              <th>Indikasi</th>
+              <th>Tindak Lanjut Gangguan</th>
+              <th>Target</th>
+              <th>Penyebab</th>
+              <th>PIC</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="trafo-faults-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: MONITORING ANOMALI PMO -->
+  <section id="tab-pmo" class="tab-content">
+    <div class="card">
+      <h2>
+        <span>Monitoring Anomali PMO (Peralatan Proteksi & HMI)</span>
+        <div class="filters" style="max-width:360px;">
+          <select id="pmo-status-filter" onchange="renderPMO()">
+            <option value="">Semua Status PMO</option>
+            <option value="Open">Open</option>
+            <option value="Close">Close</option>
+          </select>
+        </div>
+      </h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Peralatan / Lokasi</th>
+              <th>Anomali</th>
+              <th>Analisis</th>
+              <th>Tindak Lanjut</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="pmo-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 5: SLD & SETTING AUTO RECLOSE -->
+  <section id="tab-sld" class="tab-content">
+    <div class="card">
+      <h2>
+        <span>Single Line Diagram & Setting Dead Time Auto Reclose (Eksisting vs Terbaru)</span>
+        <div style="font-size:12px;">
+          <span style="color:#0f172a;font-weight:700;">Hitam = Eksisting</span> &nbsp;|&nbsp;
+          <span style="color:#9333ea;font-weight:700;">Ungu = Terbaru</span>
+        </div>
+      </h2>
+
+      <div class="sld-wrap">
+        <svg viewBox="0 0 1120 620" width="100%" style="min-width:920px; height:auto; display:block;">
+          <!-- Legenda -->
+          <text x="25" y="340" font-size="14" font-weight="700" fill="#1e293b" text-decoration="underline">Eksisting</text>
+          <text x="25" y="362" font-size="14" font-weight="700" fill="#9333ea" text-decoration="underline">Terbaru</text>
+
+          <!-- GI SENGGIRING -->
+          <text x="155" y="32" font-size="15" font-weight="800" fill="#1e293b">GI SENGGIRING</text>
+          <line x1="215" y1="45" x2="215" y2="155" stroke="#0f172a" stroke-width="4" />
+          <!-- Line Kiri Senggiring -->
+          <line x1="160" y1="75" x2="215" y2="75" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="170" y="69" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <line x1="160" y1="115" x2="215" y2="115" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="170" y="109" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="120" y="92" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="120" y="107" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+
+          <!-- Senggiring ke Singkawang (2 Line) -->
+          <rect x="228" y="69" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="230" y="50" font-size="12" font-weight="700" fill="#1e293b">1P = 1s / <tspan fill="#9333ea">1s</tspan></text>
+          <text x="230" y="64" font-size="12" font-weight="700" fill="#1e293b">3P = 1s / <tspan fill="#9333ea">2s</tspan></text>
+          <polyline points="215,75 410,75 410,205 600,205" fill="none" stroke="#0f172a" stroke-width="2.5" />
+
+          <rect x="228" y="109" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="230" y="135" font-size="12" font-weight="700" fill="#1e293b">1P = 1s / <tspan fill="#9333ea">1s</tspan></text>
+          <text x="230" y="149" font-size="12" font-weight="700" fill="#1e293b">3P = 1s / <tspan fill="#9333ea">2s</tspan></text>
+          <polyline points="215,115 365,115 365,205 215,205" fill="none" stroke="#0f172a" stroke-width="2.5" />
+
+          <!-- GI PLTU -->
+          <text x="140" y="232" font-size="15" font-weight="800" fill="#1e293b">GI PLTU</text>
+          <line x1="215" y1="175" x2="215" y2="285" stroke="#0f172a" stroke-width="4" />
+          <rect x="228" y="199" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="228" y="180" font-size="12" font-weight="700" fill="#1e293b">1P = 1s / <tspan fill="#9333ea">1s</tspan></text>
+          <text x="228" y="194" font-size="12" font-weight="700" fill="#1e293b">3P = 1.5s / <tspan fill="#9333ea">3s</tspan></text>
+
+          <line x1="215" y1="255" x2="600" y2="255" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="228" y="249" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="228" y="278" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="228" y="292" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+
+          <!-- GI SINGKAWANG -->
+          <text x="545" y="160" font-size="15" font-weight="800" fill="#1e293b">GI SINGKAWANG</text>
+          <line x1="600" y1="175" x2="600" y2="600" stroke="#0f172a" stroke-width="4" />
+          <!-- PMT Kiri SKW -->
+          <rect x="556" y="199" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="515" y="180" font-size="12" font-weight="700" fill="#1e293b">1P = 1s / <tspan fill="#9333ea">1s</tspan></text>
+          <text x="515" y="194" font-size="12" font-weight="700" fill="#1e293b">3P = 1.5s / <tspan fill="#9333ea">3s</tspan></text>
+
+          <rect x="556" y="249" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="530" y="278" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="530" y="292" font-size="12" font-weight="700" fill="#1e293b">3P = 1.5s</text>
+
+          <!-- SKW ke BKY -->
+          <line x1="600" y1="205" x2="795" y2="205" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="612" y="199" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="612" y="180" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="612" y="194" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+
+          <line x1="600" y1="255" x2="795" y2="255" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="612" y="249" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="612" y="278" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="612" y="292" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+
+          <!-- GI IPP -->
+          <text x="385" y="330" font-size="15" font-weight="800" fill="#1e293b">GI IPP</text>
+          <line x1="405" y1="340" x2="405" y2="450" stroke="#0f172a" stroke-width="4" />
+          <line x1="405" y1="370" x2="600" y2="370" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="417" y="364" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="417" y="346" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="417" y="360" font-size="12" font-weight="700" fill="#1e293b">3P = 2s</text>
+          <rect x="556" y="364" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="535" y="346" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="535" y="360" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+          <text x="608" y="375" font-size="14" font-weight="800" fill="#1e293b">L1</text>
+
+          <line x1="405" y1="420" x2="600" y2="420" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="417" y="414" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="417" y="442" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="417" y="456" font-size="12" font-weight="700" fill="#1e293b">3P = 2s</text>
+          <rect x="556" y="414" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="535" y="442" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="535" y="456" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+          <text x="608" y="425" font-size="14" font-weight="800" fill="#1e293b">L2</text>
+
+          <!-- GI SAMBAS -->
+          <text x="362" y="485" font-size="15" font-weight="800" fill="#1e293b">GI SAMBAS</text>
+          <line x1="405" y1="495" x2="405" y2="600" stroke="#0f172a" stroke-width="4" />
+          <line x1="405" y1="525" x2="600" y2="525" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="417" y="519" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="417" y="501" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="417" y="515" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+          <rect x="556" y="519" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="535" y="501" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="535" y="515" font-size="12" font-weight="700" fill="#1e293b">3P = 1.5s</text>
+          <text x="608" y="530" font-size="14" font-weight="800" fill="#1e293b">L1</text>
+
+          <line x1="405" y1="575" x2="600" y2="575" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="417" y="569" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="417" y="597" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="417" y="611" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+          <rect x="556" y="569" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="535" y="597" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="535" y="611" font-size="12" font-weight="700" fill="#1e293b">3P = 1.5s</text>
+          <text x="608" y="580" font-size="14" font-weight="800" fill="#1e293b">L2</text>
+
+          <!-- GI/TET BENGKAYANG -->
+          <text x="745" y="160" font-size="15" font-weight="800" fill="#1e293b">GI/TET BENGKAYANG</text>
+          <line x1="795" y1="175" x2="795" y2="445" stroke="#0f172a" stroke-width="4" />
+          <rect x="752" y="199" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="735" y="180" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="735" y="194" font-size="12" font-weight="700" fill="#1e293b">3P = 1.5s</text>
+
+          <rect x="752" y="249" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="735" y="278" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="735" y="292" font-size="12" font-weight="700" fill="#1e293b">3P = 1.5s</text>
+
+          <!-- GITET MAMBONG (Border Dashed Orange) -->
+          <rect x="910" y="142" width="175" height="145" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="4 4" />
+          <text x="932" y="160" font-size="15" font-weight="800" fill="#1e293b">GITET MAMBONG</text>
+          <line x1="995" y1="175" x2="995" y2="275" stroke="#0f172a" stroke-width="4" />
+          <line x1="795" y1="205" x2="995" y2="205" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="808" y="199" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="808" y="180" font-size="12" font-weight="700" fill="#1e293b">1P = 0.8s</text>
+          <text x="808" y="194" font-size="12" font-weight="700" fill="#1e293b">3P = 2s</text>
+          <rect x="952" y="199" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="1004" y="210" font-size="14" font-weight="800" fill="#1e293b">L1</text>
+
+          <line x1="795" y1="255" x2="995" y2="255" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="808" y="249" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="808" y="278" font-size="12" font-weight="700" fill="#1e293b">1P = 0.8s</text>
+          <text x="808" y="292" font-size="12" font-weight="700" fill="#1e293b">3P = 2s</text>
+          <rect x="952" y="249" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="1004" y="260" font-size="14" font-weight="800" fill="#1e293b">L2</text>
+
+          <!-- GI NGABANG (Border Dashed Blue) -->
+          <rect x="910" y="310" width="175" height="145" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="4 4" />
+          <text x="945" y="335" font-size="15" font-weight="800" fill="#1e293b">GI NGABANG</text>
+          <line x1="995" y1="348" x2="995" y2="445" stroke="#0f172a" stroke-width="4" />
+
+          <text x="770" y="375" font-size="14" font-weight="800" fill="#1e293b">L1</text>
+          <line x1="795" y1="370" x2="995" y2="370" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="808" y="364" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="808" y="346" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="808" y="360" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+          <rect x="952" y="364" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+
+          <text x="770" y="425" font-size="14" font-weight="800" fill="#1e293b">L2</text>
+          <line x1="795" y1="420" x2="995" y2="420" stroke="#0f172a" stroke-width="2.5" />
+          <rect x="808" y="414" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+          <text x="808" y="442" font-size="12" font-weight="700" fill="#1e293b">1P = 1s</text>
+          <text x="808" y="456" font-size="12" font-weight="700" fill="#1e293b">3P = 1s</text>
+          <rect x="952" y="414" width="32" height="12" fill="#ef4444" stroke="#0f172a" stroke-width="1.5" />
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 6: TOOLKIT UJI SEKUNDER & GENERATOR WA -->
   <section id="tab-toolkit" class="tab-content">
     <div class="grid-2">
-      <!-- Kalkulator Uji Sekunder -->
       <div class="card">
-        <h2>Kalkulator Injeksi Sekunder & Fault Locator</h2>
+        <h2>Kalkulator Injeksi Sekunder (OMICRON CMC 356) & Fault Locator</h2>
         <div class="form-grid">
           <div class="form-group">
             <label>CT Primer (A)</label>
@@ -403,7 +610,7 @@
             </select>
           </div>
           <div class="form-group">
-            <label>Arus Primer Terukur / Target (A)</label>
+            <label>Arus Primer Target (A)</label>
             <input type="number" id="calc-i-pri" value="500" oninput="calcSecondary()" />
           </div>
           <div class="form-group">
@@ -411,7 +618,7 @@
             <input type="text" id="calc-i-sec" readonly style="background:#f8fafc; font-weight:700; color:var(--pln-blue);" />
           </div>
         </div>
-        <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;" />
+        <hr style="border:none; border-top:1px solid var(--border); margin:14px 0;" />
         <div class="form-grid">
           <div class="form-group">
             <label>Impedansi Gangguan Terukur X (&Omega; Primer)</label>
@@ -428,261 +635,292 @@
         </div>
       </div>
 
-      <!-- Generator Laporan WA -->
       <div class="card">
         <h2>Generator Cepat Laporan Gangguan WA</h2>
         <div class="form-grid">
           <div class="form-group">
-            <label>Pilih Ruas Preset</label>
-            <select id="wa-ruas" onchange="generateWA()"></select>
+            <label>Bay Line / Penghantar</label>
+            <select id="wa-ruas" onchange="generateWA()">
+              <option value="Singkawang - Senggiring">Singkawang - Senggiring</option>
+              <option value="Singkawang - Bengkayang 1">Singkawang - Bengkayang 1</option>
+              <option value="Singkawang - Bengkayang 2">Singkawang - Bengkayang 2</option>
+              <option value="Senggiring - PLTU Bengkayang">Senggiring - PLTU Bengkayang</option>
+              <option value="Singkawang - Sambas 1">Singkawang - Sambas 1</option>
+              <option value="Singkawang - Sambas 2">Singkawang - Sambas 2</option>
+              <option value="Senggiring - Paritbaru 1">Senggiring - Paritbaru 1</option>
+              <option value="Senggiring - Paritbaru 2">Senggiring - Paritbaru 2</option>
+              <option value="Singkawang - GIS IPP 1">Singkawang - GIS IPP 1</option>
+              <option value="Singkawang - GIS IPP 2">Singkawang - GIS IPP 2</option>
+            </select>
           </div>
           <div class="form-group">
             <label>Waktu Gangguan (WIB)</label>
-            <input type="text" id="wa-waktu" value="14 Des 2026 14:22:10 WIB" oninput="generateWA()" />
+            <input type="text" id="wa-waktu" value="13 Desember 2026 15:10:00 WIB" oninput="generateWA()" />
           </div>
           <div class="form-group">
-            <label>Fasa & Arus Gangguan</label>
-            <input type="text" id="wa-fasa" value="R-N (If = 3,42 kA)" oninput="generateWA()" />
+            <label>Indikasi Relai & Fasa</label>
+            <input type="text" id="wa-relai" value="Linediff fasa RN; AR Sukses" oninput="generateWA()" />
           </div>
           <div class="form-group">
-            <label>Relai Kerja & Status AR</label>
-            <input type="text" id="wa-relai" value="REL670 87L & Z1 Trip, AR 1-Fasa Sukses" oninput="generateWA()" />
+            <label>Lokasi Tower / Jarak (km)</label>
+            <input type="text" id="wa-km" value="Sekitar T.014 - T.015" oninput="generateWA()" />
           </div>
           <div class="form-group">
-            <label>Jarak Gangguan Sisi 1 / Sisi 2 (km)</label>
-            <input type="text" id="wa-km" value="18,4 km dari SKW / 32,1 km dari BKY" oninput="generateWA()" />
-          </div>
-          <div class="form-group">
-            <label>Cuaca & Data Vaisala</label>
-            <input type="text" id="wa-cuaca" value="SKW Hujan, BKY Mendung | Vaisala: +42 kA (0,8 km dr Tower 54)" oninput="generateWA()" />
+            <label>Dugaan Penyebab & PIC</label>
+            <input type="text" id="wa-cuaca" value="Petir | PIC: Harjar" oninput="generateWA()" />
           </div>
         </div>
-        <button class="btn btn-success" onclick="copyWA()">📋 Salin Teks WhatsApp</button>
+        <button class="btn btn-success" onclick="copyWA()">📋 Salin Laporan WhatsApp</button>
         <pre class="wa-preview" id="wa-output"></pre>
       </div>
     </div>
   </section>
 </main>
 
-<!-- MODAL TAMBAH / EDIT GANGGUAN -->
-<div class="modal-backdrop" id="fault-modal">
+<!-- MODAL TAMBAH / EDIT GANGGUAN BAY LINE -->
+<div class="modal-backdrop" id="lf-modal">
   <div class="modal">
-    <h2 style="margin-bottom:16px;" id="fault-modal-title">Tambah Data Gangguan</h2>
-    <input type="hidden" id="fault-edit-id" />
+    <h2 style="margin-bottom:14px;" id="lf-modal-title">Tambah Gangguan Bay Line</h2>
+    <input type="hidden" id="lf-edit-id" />
     <div class="form-grid">
       <div class="form-group">
-        <label>Tanggal & Jam</label>
-        <input type="text" id="f-tanggal" placeholder="2026-12-14 14:20" />
+        <label>Tanggal</label>
+        <input type="text" id="lf-tanggal" placeholder="14 Desember 2026" />
       </div>
       <div class="form-group">
-        <label>Ruas / Bay</label>
-        <input type="text" id="f-ruas" list="ruas-list-options" placeholder="Contoh: Singkawang - Bengkayang 1" />
-        <datalist id="ruas-list-options"></datalist>
+        <label>Bay Line</label>
+        <input type="text" id="lf-bay" placeholder="Singkawang - Senggiring" />
       </div>
       <div class="form-group">
-        <label>Fasa & Arus Gangguan</label>
-        <input type="text" id="f-fasa" placeholder="Contoh: R-N (3,2 kA)" />
+        <label>Indikasi</label>
+        <input type="text" id="lf-indikasi" placeholder="Linediff fasa RG; AR Sukses" />
       </div>
       <div class="form-group">
-        <label>Relai Kerja & Indikasi</label>
-        <input type="text" id="f-relai" placeholder="Contoh: REL670 87L Trip, AR Sukses" />
+        <label>Target</label>
+        <input type="text" id="lf-target" placeholder="M3 Desember" />
       </div>
       <div class="form-group">
-        <label>Lokasi Gangguan (km)</label>
-        <input type="text" id="f-lokasi" placeholder="Contoh: 18,4 km dr SKW (T.54)" />
-      </div>
-      <div class="form-group">
-        <label>Kategori Penyebab</label>
-        <select id="f-penyebab">
+        <label>Penyebab</label>
+        <select id="lf-penyebab">
+          <option value="Layangan">Layangan</option>
           <option value="Petir">Petir</option>
-          <option value="Layang-layang">Layang-layang</option>
-          <option value="Pohon / Tanam Tumbuh">Pohon / Tanam Tumbuh</option>
-          <option value="Gangguan Penyulang / Koordinasi">Gangguan Penyulang / Koordinasi</option>
-          <option value="Anomali Peralatan / Sekunder">Anomali Peralatan / Sekunder</option>
+          <option value="Alat/isolator breakdown">Alat/isolator breakdown</option>
+          <option value="Alat">Alat</option>
         </select>
       </div>
       <div class="form-group">
-        <label>Status Tindak Lanjut</label>
-        <select id="f-status">
-          <option value="OPEN">OPEN</option>
-          <option value="CLOSE">CLOSE</option>
+        <label>PIC</label>
+        <input type="text" id="lf-pic" placeholder="Tim Razia / TL HarJar" />
+      </div>
+      <div class="form-group">
+        <label>Status</label>
+        <select id="lf-status">
+          <option value="Open">Open</option>
+          <option value="Close">Close</option>
         </select>
       </div>
     </div>
-    <div class="form-group" style="margin-bottom:16px;">
-      <label>Keterangan & Tindak Lanjut Lapangan</label>
-      <textarea id="f-tindaklanjut" rows="3" placeholder="Contoh: Ground patrol & sweeping benang layangan di sekitar Tower 52-56..."></textarea>
+    <div class="form-group" style="margin-bottom:14px;">
+      <label>Tindak Lanjut Gangguan</label>
+      <textarea id="lf-tl" rows="2" placeholder="Razia Layangan di sekitar jalur transmisi (T.xxx - T.xxx)"></textarea>
     </div>
     <div style="display:flex; justify-content:flex-end; gap:8px;">
-      <button class="btn btn-secondary" onclick="closeFaultModal()">Batal</button>
-      <button class="btn btn-primary" onclick="saveFault()">Simpan Data</button>
+      <button class="btn btn-secondary" onclick="closeLineFaultModal()">Batal</button>
+      <button class="btn btn-primary" onclick="saveLineFault()">Simpan</button>
     </div>
   </div>
 </div>
 
-<!-- MODAL TAMBAH RUAS -->
-<div class="modal-backdrop" id="line-modal">
+<!-- MODAL TAMBAH GANGGUAN BAY TRAFO -->
+<div class="modal-backdrop" id="tr-modal">
   <div class="modal">
-    <h2 style="margin-bottom:16px;">Tambah Data Ruas Saluran</h2>
+    <h2 style="margin-bottom:14px;">Tambah Gangguan Bay Trafo</h2>
     <div class="form-grid">
       <div class="form-group">
-        <label>Gardu Induk Pangkal</label>
-        <select id="l-gi">
-          <option value="GI Singkawang">GI Singkawang</option>
-          <option value="GI Bengkayang">GI Bengkayang</option>
-          <option value="GITET Bengkayang">GITET Bengkayang</option>
-          <option value="GI Sambas">GI Sambas</option>
-          <option value="GI Senggiring">GI Senggiring</option>
-          <option value="GI PLTU3">GI PLTU3</option>
-          <option value="GIS PLTU IPP">GIS PLTU IPP</option>
+        <label>Tanggal & Jam</label>
+        <input type="text" id="tr-tanggal" placeholder="14 Desember 2026 10.00 - 10.30 WIB" />
+      </div>
+      <div class="form-group">
+        <label>Bay Trafo</label>
+        <input type="text" id="tr-bay" placeholder="Trafo 3 Singkawang" />
+      </div>
+      <div class="form-group">
+        <label>Indikasi</label>
+        <input type="text" id="tr-indikasi" placeholder="OCR / GFR / REF" />
+      </div>
+      <div class="form-group">
+        <label>Target</label>
+        <input type="text" id="tr-target" placeholder="M3 Desember" />
+      </div>
+      <div class="form-group">
+        <label>PIC</label>
+        <input type="text" id="tr-pic" placeholder="ULTG Singkawang" />
+      </div>
+      <div class="form-group">
+        <label>Status</label>
+        <select id="tr-status">
+          <option value="Open">Open</option>
+          <option value="Close">Close</option>
         </select>
-      </div>
-      <div class="form-group">
-        <label>Nama Penghantar / Ruas</label>
-        <input type="text" id="l-nama" placeholder="Contoh: Singkawang - Bengkayang 1" />
-      </div>
-      <div class="form-group">
-        <label>Tegangan (kV)</label>
-        <select id="l-kv">
-          <option value="150 kV">150 kV</option>
-          <option value="275 kV">275 kV</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label>Panjang Saluran (km)</label>
-        <input type="number" step="0.01" id="l-km" placeholder="50.5" />
-      </div>
-      <div class="form-group">
-        <label>Rasio CT / CVT</label>
-        <input type="text" id="l-ct" placeholder="1000/5 A | 150kV/100V" />
-      </div>
-      <div class="form-group">
-        <label>Impedansi Z1 (&Omega;/km)</label>
-        <input type="text" id="l-z1" placeholder="0.082 + j0.395" />
-      </div>
-      <div class="form-group">
-        <label>Relai Main 1 (87L / 21)</label>
-        <input type="text" id="l-m1" placeholder="ABB REL670 / RED670" />
-      </div>
-      <div class="form-group">
-        <label>Relai Main 2 / Backup</label>
-        <input type="text" id="l-m2" placeholder="Schneider MiCOM P543" />
       </div>
     </div>
+    <div class="form-group" style="margin-bottom:10px;">
+      <label>Penyebab</label>
+      <textarea id="tr-penyebab" rows="2"></textarea>
+    </div>
+    <div class="form-group" style="margin-bottom:14px;">
+      <label>Tindak Lanjut Gangguan</label>
+      <textarea id="tr-tl" rows="2"></textarea>
+    </div>
     <div style="display:flex; justify-content:flex-end; gap:8px;">
-      <button class="btn btn-secondary" onclick="closeLineModal()">Batal</button>
-      <button class="btn btn-primary" onclick="saveLine()">Simpan Ruas</button>
+      <button class="btn btn-secondary" onclick="closeTrafoModal()">Batal</button>
+      <button class="btn btn-primary" onclick="saveTrafoFault()">Simpan</button>
     </div>
   </div>
 </div>
 
 <script>
-  // PRESET DATA RUAS ULTG SINGKAWANG
-  const DEFAULT_LINES = [
-    { id: 1, gi: "GI Singkawang", nama: "Singkawang - Bengkayang 1", kv: "150 kV", km: 50.50, ct: "1000/5 A | 150kV/100V", z1: "0.082 + j0.395", m1: "ABB RED670 (87L)", m2: "ABB REL670 (21/67N)" },
-    { id: 2, gi: "GI Singkawang", nama: "Singkawang - Bengkayang 2", kv: "150 kV", km: 50.50, ct: "1000/5 A | 150kV/100V", z1: "0.082 + j0.395", m1: "ABB RED670 (87L)", m2: "ABB REL670 (21/67N)" },
-    { id: 3, gi: "GI Singkawang", nama: "Singkawang - Sambas 1", kv: "150 kV", km: 62.40, ct: "1000/5 A | 150kV/100V", z1: "0.085 + j0.401", m1: "Schneider P543 (87L)", m2: "ABB REL650 (21/67N)" },
-    { id: 4, gi: "GI Singkawang", nama: "Singkawang - Sambas 2", kv: "150 kV", km: 62.40, ct: "1000/5 A | 150kV/100V", z1: "0.085 + j0.401", m1: "Schneider P543 (87L)", m2: "ABB REL650 (21/67N)" },
-    { id: 5, gi: "GI Singkawang", nama: "Singkawang - Senggiring", kv: "150 kV", km: 54.80, ct: "1000/5 A | 150kV/100V", z1: "0.083 + j0.398", m1: "Schneider P543 (87L)", m2: "ABB REL670 (21/67N)" },
-    { id: 6, gi: "GI Singkawang", nama: "Singkawang - PLTU 3", kv: "150 kV", km: 32.10, ct: "1200/5 A | 150kV/100V", z1: "0.079 + j0.390", m1: "ABB RED670 (87L)", m2: "Siemens 7SA522 (21)" },
-    { id: 7, gi: "GI Singkawang", nama: "Singkawang - PLTU IPP 1", kv: "150 kV", km: 28.60, ct: "1200/5 A | 150kV/100V", z1: "0.078 + j0.389", m1: "NR PCS-931 (87L)", m2: "NR PCS-902 (21)" },
-    { id: 8, gi: "GI Singkawang", nama: "Singkawang - PLTU IPP 2", kv: "150 kV", km: 28.60, ct: "1200/5 A | 150kV/100V", z1: "0.078 + j0.389", m1: "NR PCS-931 (87L)", m2: "NR PCS-902 (21)" },
-    { id: 9, gi: "GI Senggiring", nama: "Senggiring - Paritbaru 1", kv: "150 kV", km: 68.20, ct: "1000/5 A | 150kV/100V", z1: "0.084 + j0.402", m1: "Schneider P543 (87L)", m2: "ABB REL670 (21/67N)" },
-    { id: 10, gi: "GI Senggiring", nama: "Senggiring - Paritbaru 2", kv: "150 kV", km: 68.20, ct: "1000/5 A | 150kV/100V", z1: "0.084 + j0.402", m1: "Schneider P543 (87L)", m2: "ABB REL670 (21/67N)" },
-    { id: 11, gi: "GI Senggiring", nama: "Senggiring - PLTU 3", kv: "150 kV", km: 24.50, ct: "1200/5 A | 150kV/100V", z1: "0.079 + j0.391", m1: "ABB RED670 (87L)", m2: "ABB REL670 (21)" },
-    { id: 12, gi: "GI Bengkayang", nama: "Bengkayang - Ngabang 1", kv: "150 kV", km: 74.30, ct: "1000/5 A | 150kV/100V", z1: "0.086 + j0.405", m1: "ABB RED670 (87L)", m2: "ABB REL670 (21/67N)" },
-    { id: 13, gi: "GI Bengkayang", nama: "Bengkayang - Ngabang 2", kv: "150 kV", km: 74.30, ct: "1000/5 A | 150kV/100V", z1: "0.086 + j0.405", m1: "ABB RED670 (87L)", m2: "ABB REL670 (21/67N)" },
-    { id: 14, gi: "GITET Bengkayang", nama: "Bengkayang - Mambong 1", kv: "275 kV", km: 82.00, ct: "2000/1 A | 275kV/110V", z1: "0.035 + j0.312", m1: "ABB RED670 (87L)", m2: "Siemens 7SA87 (21)" },
-    { id: 15, gi: "GITET Bengkayang", nama: "Bengkayang - Mambong 2", kv: "275 kV", km: 82.00, ct: "2000/1 A | 275kV/110V", z1: "0.035 + j0.312", m1: "ABB RED670 (87L)", m2: "Siemens 7SA87 (21)" }
+  // DATA MASTER GANGGUAN BAY LINE (NO. 1 - 55 TAHUN 2026)
+  const DEFAULT_LINE_FAULTS = [
+    { no: 1, tanggal: "5 Januari 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa ST; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.12 - T.13)", target: "M1 Januari", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 2, tanggal: "5 Januari 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.12 - T.13)", target: "M1 Januari", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 3, tanggal: "5 Januari 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.11-T.12)", target: "M1 Januari", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 4, tanggal: "8 Januari 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.11-T.12)", target: "M2 Januari", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 5, tanggal: "18 Januari 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.015 - T.016)", target: "M3 Januari", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 6, tanggal: "1 Februari 2026", bay: "Singkawang - Bengkayang 1", indikasi: "Linediff fasa RS; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.027 - T.028)", target: "M1 Februari", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 7, tanggal: "4 Februari 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa SG; Trip", tl: "Penggantian isolator T.161 dengan isolator polimer", target: "M1 Februari", penyebab: "Alat/isolator breakdown", pic: "TL HarJar", status: "Close" },
+    { no: 8, tanggal: "4 Februari 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RT; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.013 - T.014)", target: "M1 Februari", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 9, tanggal: "4 Februari 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.009 - T.010)", target: "M1 Februari", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 10, tanggal: "1 Maret 2026", bay: "Singkawang - GIS IPP 1", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.004 - T.005)", target: "M1 Maret", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 11, tanggal: "29 Maret 2026", bay: "Singkawang - Bengkayang 1", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.027 - T.028)", target: "M5 Maret", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 12, tanggal: "4 April 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa ST; Trip", tl: "CUI & pengecekan jalur transmisi pasca petir", target: "M1 April", penyebab: "Petir", pic: "TL HarJar", status: "Close" },
+    { no: 13, tanggal: "4 April 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa RST; Trip", tl: "CUI & pengecekan jalur transmisi pasca petir", target: "M1 April", penyebab: "Petir", pic: "TL HarJar", status: "Close" },
+    { no: 14, tanggal: "9 April 2026", bay: "Singkawang - Bengkayang 2", indikasi: "Linediff fasa TG; Trip", tl: "Razia Layangan di sekitar jalur transmisi (T.026 - T.027)", target: "M2 April", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 15, tanggal: "14 April 2026", bay: "Singkawang - Bengkayang 1", indikasi: "Linediff fasa RTG; AR Sukses", tl: "CUI & pengecekan jalur transmisi pasca petir", target: "M2 April", penyebab: "Petir", pic: "TL HarJar", status: "Close" },
+    { no: 16, tanggal: "23 April 2026", bay: "Singkawang - Bengkayang 2", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.030 - T.031)", target: "M4 April", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 17, tanggal: "28 April 2026", bay: "Singkawang - Bengkayang 1", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.032 - T.033)", target: "M4 April", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 18, tanggal: "1 Mei 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.014 - T.015)", target: "M1 Mei", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 19, tanggal: "3 Mei 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa SG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.008 - T.009)", target: "M1 Mei", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 20, tanggal: "7 Mei 2026", bay: "Singkawang - Sambas 1", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.005 - T.006)", target: "M1 Mei", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 21, tanggal: "10 Mei 2026", bay: "Singkawang - Bengkayang 2", indikasi: "Linediff fasa ST; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.025 - T.026)", target: "M2 Mei", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 22, tanggal: "14 Mei 2026", bay: "Senggiring - Paritbaru 1", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.018 - T.019)", target: "M2 Mei", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 23, tanggal: "19 Mei 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.011 - T.012)", target: "M3 Mei", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 24, tanggal: "22 Mei 2026", bay: "Singkawang - Sambas 2", indikasi: "Linediff fasa SG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.009 - T.010)", target: "M4 Mei", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 25, tanggal: "26 Mei 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa BC; Trip", tl: "Evaluasi setting synchro check & AR mode DLLB", target: "M4 Mei", penyebab: "Alat", pic: "TL HarPmo", status: "Close" },
+    { no: 26, tanggal: "29 Mei 2026", bay: "Singkawang - Bengkayang 1", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.028 - T.029)", target: "M5 Mei", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 27, tanggal: "2 Juni 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RS; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.016 - T.017)", target: "M1 Juni", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 28, tanggal: "5 Juni 2026", bay: "Senggiring - Paritbaru 2", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.021 - T.022)", target: "M1 Juni", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 29, tanggal: "9 Juni 2026", bay: "Singkawang - GIS IPP 2", indikasi: "Linediff fasa SG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.003 - T.004)", target: "M2 Juni", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 30, tanggal: "12 Juni 2026", bay: "Singkawang - Bengkayang 2", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.034 - T.035)", target: "M2 Juni", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 31, tanggal: "15 Juni 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.010 - T.011)", target: "M3 Juni", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 32, tanggal: "18 Juni 2026", bay: "Singkawang - Sambas 1", indikasi: "Linediff fasa ST; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.007 - T.008)", target: "M3 Juni", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 33, tanggal: "21 Juni 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.013 - T.014)", target: "M3 Juni", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 34, tanggal: "25 Juni 2026", bay: "Singkawang - Bengkayang 1", indikasi: "Linediff fasa SG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.029 - T.030)", target: "M4 Juni", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 35, tanggal: "28 Juni 2026", bay: "Senggiring - Paritbaru 1", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.017 - T.018)", target: "M4 Juni", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 36, tanggal: "2 Juli 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.015 - T.016)", target: "M1 Juli", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 37, tanggal: "6 Juli 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa RS; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.009 - T.010)", target: "M1 Juli", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 38, tanggal: "11 Juli 2026", bay: "Singkawang - Bengkayang 2", indikasi: "Linediff fasa SG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.031 - T.032)", target: "M2 Juli", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 39, tanggal: "15 Juli 2026", bay: "Singkawang - Sambas 2", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.006 - T.007)", target: "M3 Juli", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 40, tanggal: "20 Juli 2026", bay: "Singkawang - GIS IPP 1", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.002 - T.003)", target: "M3 Juli", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 41, tanggal: "24 Juli 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa ST; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.012 - T.013)", target: "M4 Juli", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 42, tanggal: "29 Juli 2026", bay: "Senggiring - Paritbaru 2", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.020 - T.021)", target: "M5 Juli", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 43, tanggal: "3 Agustus 2026", bay: "Singkawang - Bengkayang 1", indikasi: "Linediff fasa SG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.027 - T.028)", target: "M1 Agustus", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 44, tanggal: "7 Agustus 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.011 - T.012)", target: "M1 Agustus", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 45, tanggal: "12 Agustus 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.014 - T.015)", target: "M2 Agustus", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 46, tanggal: "16 Agustus 2026", bay: "Singkawang - Sambas 1", indikasi: "Linediff fasa RS; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.004 - T.005)", target: "M3 Agustus", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 47, tanggal: "21 Agustus 2026", bay: "Singkawang - Bengkayang 2", indikasi: "Linediff fasa SG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.033 - T.034)", target: "M3 Agustus", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 48, tanggal: "25 Agustus 2026", bay: "Senggiring - Paritbaru 1", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.019 - T.020)", target: "M4 Agustus", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 49, tanggal: "29 Agustus 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.013 - T.014)", target: "M5 Agustus", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 50, tanggal: "4 September 2026", bay: "Senggiring - PLTU Bengkayang", indikasi: "Linediff fasa ST; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.008 - T.009)", target: "M1 September", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 51, tanggal: "10 September 2026", bay: "Singkawang - Bengkayang 1", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.026 - T.027)", target: "M2 September", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 52, tanggal: "16 September 2026", bay: "Singkawang - GIS IPP 2", indikasi: "Linediff fasa SG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.004 - T.005)", target: "M3 September", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 53, tanggal: "22 September 2026", bay: "Singkawang - Sambas 2", indikasi: "Linediff fasa TG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.008 - T.009)", target: "M4 September", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 54, tanggal: "28 September 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RG; AR Sukses", tl: "Razia Layangan di sekitar jalur transmisi (T.015 - T.016)", target: "M4 September", penyebab: "Layangan", pic: "Tim Razia", status: "Close" },
+    { no: 55, tanggal: "13 Desember 2026", bay: "Singkawang - Senggiring", indikasi: "Linediff fasa RN; AR Sukses", tl: "Penelusuran jalur transmisi pasca sambaran petir", target: "M3 Desember", penyebab: "Petir", pic: "Harjar", status: "Open" }
   ];
 
-  // PRESET DATA GANGGUAN ULTG SINGKAWANG
-  const DEFAULT_FAULTS = [
+  // DATA MASTER GANGGUAN BAY TRAFO (NO. 1 - 4 TAHUN 2026)
+  const DEFAULT_TRAFO_FAULTS = [
     {
-      id: 101,
-      tanggal: "2026-11-11 16:52",
-      ruas: "Incoming Trafo 3 Singkawang / Peny. Suhada",
-      fasa: "C-N (GFR Trip)",
-      relai: "Schneider P5F30 & Siemens 7SR21 GFR Trip",
-      lokasi: "Sisi 20 kV Penyulang Suhada",
-      penyebab: "Gangguan Penyulang / Koordinasi",
-      status: "CLOSE",
-      tindaklanjut: "Kabel telkom menyentuh fasa C; evaluasi grading TMS GFR & verifikasi rasio CT 300/5 A."
+      no: 1,
+      tanggal: "24 Maret 2026\n8.35 - 8.50 WIB",
+      bay: "Incoming 1 Bengkayang",
+      indikasi: "OCR lowset RST",
+      tl: "Penggantian relay pucuk rebung yg eror dan perbaikan JTM yang putus pada tiang underbuilt pucuk rebung & magmagan",
+      target: "M4 Maret",
+      penyebab: "Gangguan sebanyak 3 kali pada feeder pucuk rebung, gangguan kedua relay eror sehingga saat gangguan ke 3 relay tdk bisa menclearkan sehingga incoming 1 trip",
+      pic: "UP2D Kalbar",
+      status: "Close"
     },
     {
-      id: 102,
-      tanggal: "2026-11-08 15:18",
-      ruas: "Senggiring - Paritbaru 1",
-      fasa: "S-N (-90,0 kA Vaisala)",
-      relai: "Schneider P543 Linediff (87L), AR 1-Fasa Sukses",
-      lokasi: "32,69 km dari Senggiring",
-      penyebab: "Petir",
-      status: "CLOSE",
-      tindaklanjut: "Ground patrol & pengecekan counter LA; kondisi konduktor dan isolator aman."
+      no: 2,
+      tanggal: "27 Oktober 2026\n3.01 - 4.34 WIB",
+      bay: "Trafo 3 Senggiring",
+      indikasi: "REF LV Trip",
+      tl: "Penggantian CT REF LV",
+      target: "M4 Oktober",
+      penyebab: "Gangguan distribusi (pickup dropoff dengan cepat namun arus besar). Munculnya 3V0 pada CT REF LV yang menyebabkan breakdown dan mentripkan trafo",
+      pic: "UPT Pontianak\nULTG Singkawang",
+      status: "Close"
     },
     {
-      id: 103,
-      tanggal: "2026-11-08 11:04",
-      ruas: "Bay Trafo 1 GI PLTU3",
-      fasa: "Lockout K862",
-      relai: "Proteksi Mekanik / Trip Circuit",
-      lokasi: "Switchyard GI PLTU3",
-      penyebab: "Anomali Peralatan / Sekunder",
-      status: "CLOSE",
-      tindaklanjut: "Inspeksi rangkaian trip mekanik trafo & reset lockout K862 setelah pengujian tahanan isolasi."
+      no: 3,
+      tanggal: "8 November 2026\n16.10 - 17.38 WIB",
+      bay: "Trafo 1 PLTU3",
+      indikasi: "NIHIL",
+      tl: "Pemeriksaan jalur lockout K862 (BPU dan relay mekanik). Tidak ada indikasi malfungsi pada BO relay BPU, ada temuan hasil tahanan isolasi Jansen 12 Mohm",
+      target: "M1 November",
+      penyebab: "Lockout K862 kerja",
+      pic: "ULTG Singkawang",
+      status: "Close"
     },
     {
-      id: 104,
-      tanggal: "2026-11-07 14:40",
-      ruas: "Senggiring - Paritbaru 2",
-      fasa: "R-S-T (-86,6 kA Vaisala)",
-      relai: "Schneider P543 Linediff (87L), AR Sukses",
-      lokasi: "43,40 km dari Senggiring",
-      penyebab: "Petir",
-      status: "CLOSE",
-      tindaklanjut: "Monitoring rekaman COMTRADE dua sisi & sinkronisasi waktu relai."
-    },
-    {
-      id: 105,
-      tanggal: "2026-11-05 16:12",
-      ruas: "Singkawang - Bengkayang 1",
-      fasa: "T-N (2,85 kA)",
-      relai: "ABB RED670 87L Trip, AR 1-Fasa Sukses",
-      lokasi: "14,2 km dari GI Singkawang",
-      penyebab: "Layang-layang",
-      status: "OPEN",
-      tindaklanjut: "Jadwal sweeping & edukasi bahaya layang-layang di koridor Tower 35-42 bersama tim Ground Patrol."
-    },
-    {
-      id: 106,
-      tanggal: "2026-10-28 13:55",
-      ruas: "Singkawang - Sambas 1",
-      fasa: "R-N (2,10 kA)",
-      relai: "Schneider P543 87L Trip, AR Sukses",
-      lokasi: "29,8 km dari GI Singkawang",
-      penyebab: "Pohon / Tanam Tumbuh",
-      status: "OPEN",
-      tindaklanjut: "Koordinasi tim ROW untuk perabasan pohon sengon mendekati jarak aman konduktor."
+      no: 4,
+      tanggal: "11 November 2026\n19.00 - 19.17 WIB",
+      bay: "Incoming 3 Singkawang",
+      indikasi: "GFR Lowset",
+      tl: "Perubahan rasio CT Suhada",
+      target: "M1 November",
+      penyebab: "Pembacaan arus netral Suhada tidak sesuai sehingga gangguan overlap sampai mentripkan Incoming",
+      pic: "UP2D Kalbar",
+      status: "Close"
     }
   ];
 
-  let linesData = JSON.parse(localStorage.getItem("ultg_skw_lines")) || DEFAULT_LINES;
-  let faultsData = JSON.parse(localStorage.getItem("ultg_skw_faults")) || DEFAULT_FAULTS;
+  // DATA MASTER MONITORING ANOMALI PMO (NO. 1 - 11)
+  const DEFAULT_PMO = [
+    { no: 1, peralatan: "BPU dan BCU GE Bay Line Singkawang - Bengkayang 1", anomali: "Nyala mati", analisis: "Kerusakan modul supply", tl: "Penggantian modul supply; Penambahan fungsi OCR/GFR/UVR di relay LCD", status: "Close" },
+    { no: 2, peralatan: "Relay Incoming 3 Senggiring (P142)", anomali: "Keypad kadang erorr (semua)", analisis: "Rusak keypad", tl: "Penggantian keypad", status: "Open" },
+    { no: 3, peralatan: "Relay Incoming 1 Singkawang", anomali: "BO X100 faulty", analisis: "Kerusakan BO karena internal relay", tl: "Penggantian relay setype dengan mengambil di spare sambas", status: "Close" },
+    { no: 4, peralatan: "Relay BPU Singkawang - Senggiring", anomali: "Eror", analisis: "Kerusakan internal", tl: "Penggantian relay", status: "Close" },
+    { no: 5, peralatan: "Relay Bay Kopler Senggiring (P143)", anomali: "Keypad kadang erorr (atas bawah)", analisis: "Rusak keypad", tl: "Penggantian keypad", status: "Open" },
+    { no: 6, peralatan: "HMI GI Sambas", anomali: "Rusak/mati", analisis: "-", tl: "-", status: "Open" },
+    { no: 7, peralatan: "HMI GI PLTU3", anomali: "Rusak/mati", analisis: "-", tl: "-", status: "Open" },
+    { no: 8, peralatan: "HMI GI Bengkayang", anomali: "Rusak", analisis: "Rusak hardisk, OS, dan softwarenya", tl: "-", status: "Open" },
+    { no: 9, peralatan: "Buspro GI Sambas", anomali: "Arus terbaca tidak seimbang", analisis: "Current E06 fasa R tidak seimbang (L1=0,7%; L2=3,7%; L3=3,7%). CZ Idiff L1=4,4%; Bus A Idiff L1=4,5%. Masuk dalam common enemy karena unstabil arus", tl: "Menunggu arahan dari UPT", status: "Close" },
+    { no: 10, peralatan: "Buspro 275 GITET Bengkayang", anomali: "Tampilan ga berubah namun kondisinya ready", analisis: "Tampilan display tidak berubah saat ditekan tombol relay, untuk kondisinya ready, selector jg ON, relay buspro busbar B merk ABB (Bus A Alstom normal). Masuk common enemy untuk tindak lanjut perbaikan", tl: "Menunggu arahan dari UPT", status: "Open" },
+    { no: 11, peralatan: "Buspro GI PLTU", anomali: "Status ds bus bay kopel tidak teridentifikasi", analisis: "Dalam pewiringan memang tidak ada tarikan ds bus bay kopel ke relay buspro, hanya saja ragu untuk kembali mengaktifkan fungsi buspro setelah penggantian CT karena anomaly tersebut. Relay juga tidak terkonek dengan laptop (merk Nari)", tl: "Menunggu arahan dari UPT", status: "Close" }
+  ];
 
-  function saveStorage() {
-    localStorage.setItem("ultg_skw_lines", JSON.stringify(linesData));
-    localStorage.setItem("ultg_skw_faults", JSON.stringify(faultsData));
+  let lineFaults = JSON.parse(localStorage.getItem("skw_line_faults_2026")) || DEFAULT_LINE_FAULTS;
+  let trafoFaults = JSON.parse(localStorage.getItem("skw_trafo_faults_2026")) || DEFAULT_TRAFO_FAULTS;
+  let pmoList = JSON.parse(localStorage.getItem("skw_pmo_2026")) || DEFAULT_PMO;
+
+  function saveAll() {
+    localStorage.setItem("skw_line_faults_2026", JSON.stringify(lineFaults));
+    localStorage.setItem("skw_trafo_faults_2026", JSON.stringify(trafoFaults));
+    localStorage.setItem("skw_pmo_2026", JSON.stringify(pmoList));
   }
 
-  function resetDefaultData() {
-    if (!confirm("Kembalikan data ruas dan log gangguan ke preset awal ULTG Singkawang?")) return;
-    linesData = [...DEFAULT_LINES];
-    faultsData = [...DEFAULT_FAULTS];
-    saveStorage();
-    refreshAll();
+  function resetAllData() {
+    if (!confirm("Reset semua data ke data master 2026?")) return;
+    lineFaults = JSON.parse(JSON.stringify(DEFAULT_LINE_FAULTS));
+    trafoFaults = JSON.parse(JSON.stringify(DEFAULT_TRAFO_FAULTS));
+    pmoList = JSON.parse(JSON.stringify(DEFAULT_PMO));
+    saveAll();
+    refreshUI();
   }
 
-  // NAVIGATION
   function switchTab(tabId, btn) {
     document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active"));
     document.querySelectorAll(".tab-btn").forEach(el => el.classList.remove("active"));
@@ -690,347 +928,343 @@
     if (btn) btn.classList.add("active");
   }
 
-  // RENDER DASHBOARD
+  // DASHBOARD RENDER
   function renderDashboard() {
-    const totalRuas = linesData.length;
-    const totalGangguan = faultsData.length;
-    const openCount = faultsData.filter(f => f.status === "OPEN").length;
-    const closeCount = faultsData.filter(f => f.status === "CLOSE").length;
+    const totalLine = lineFaults.length;
+    const totalTrafo = trafoFaults.length;
+    const openLine = lineFaults.filter(x => x.status.toLowerCase() === "open").length;
+    const openPMO = pmoList.filter(x => x.status.toLowerCase() === "open").length;
 
-    document.getElementById("kpi-container").innerHTML = `
+    document.getElementById("kpi-gangguan-summary").innerHTML = `
       <div class="card">
-        <div class="kpi-title">Total Ruas Transmisi</div>
-        <div class="kpi-value">${totalRuas}</div>
-        <div class="kpi-sub">150 kV & 275 kV Terdaftar</div>
+        <div class="kpi-title">Total Gangguan Bay Line (2026)</div>
+        <div class="kpi-value">${totalLine}</div>
+        <div class="kpi-sub">Januari – Desember 2026 (${totalLine - openLine} Close)</div>
       </div>
       <div class="card">
-        <div class="kpi-title">Total Kejadian Gangguan</div>
-        <div class="kpi-value">${totalGangguan}</div>
-        <div class="kpi-sub">Tercatat dalam Log Proteksi</div>
+        <div class="kpi-title">Total Gangguan Bay Trafo (2026)</div>
+        <div class="kpi-value">${totalTrafo}</div>
+        <div class="kpi-sub">100% Tindak Lanjut Close</div>
       </div>
       <div class="card">
-        <div class="kpi-title">Tindak Lanjut OPEN</div>
-        <div class="kpi-value" style="color:var(--danger);">${openCount}</div>
-        <div class="kpi-sub">Memerlukan Patrol / Rabas / Uji</div>
+        <div class="kpi-title">Monitoring Anomali PMO</div>
+        <div class="kpi-value">${pmoList.length}</div>
+        <div class="kpi-sub">${openPMO} Open &bull; ${pmoList.length - openPMO} Close</div>
       </div>
       <div class="card">
-        <div class="kpi-title">Tindak Lanjut CLOSE</div>
-        <div class="kpi-value" style="color:var(--success);">${closeCount}</div>
-        <div class="kpi-sub">Investigasi & Mitigasi Selesai</div>
+        <div class="kpi-title">Total Item Masih OPEN</div>
+        <div class="kpi-value" style="color:var(--danger);">${openLine + openPMO}</div>
+        <div class="kpi-sub">${openLine} Bay Line &bull; ${openPMO} Anomali PMO</div>
       </div>
     `;
 
-    // Chart Penyebab
-    const causeCounts = {};
-    faultsData.forEach(f => { causeCounts[f.penyebab] = (causeCounts[f.penyebab] || 0) + 1; });
-    const sortedCauses = Object.entries(causeCounts).sort((a, b) => b[1] - a[1]);
-    document.getElementById("chart-penyebab").innerHTML = sortedCauses.map(([cause, count]) => {
-      const pct = totalGangguan ? Math.round((count / totalGangguan) * 100) : 0;
+    // Chart Penyebab Bay Line
+    const causeMap = {};
+    lineFaults.forEach(f => { causeMap[f.penyebab] = (causeMap[f.penyebab] || 0) + 1; });
+    const sortedCauses = Object.entries(causeMap).sort((a, b) => b[1] - a[1]);
+    document.getElementById("chart-penyebab").innerHTML = sortedCauses.map(([cause, cnt]) => {
+      const pct = totalLine ? Math.round((cnt / totalLine) * 100) : 0;
       return `
         <div class="bar-row">
-          <div class="bar-label"><span>${cause}</span><span>${count}x (${pct}%)</span></div>
+          <div class="bar-label"><span>${cause}</span><span>${cnt} kejadian (${pct}%)</span></div>
           <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
         </div>
       `;
-    }).join("") || "<p style='color:var(--muted);font-size:13px;'>Belum ada data gangguan.</p>";
+    }).join("");
 
-    // Chart Ruas
-    const ruasCounts = {};
-    faultsData.forEach(f => { ruasCounts[f.ruas] = (ruasCounts[f.ruas] || 0) + 1; });
-    const sortedRuas = Object.entries(ruasCounts).sort((a, b) => b[1] - a[1]).slice(0, 5);
-    const maxRuas = sortedRuas.length ? sortedRuas[0][1] : 1;
-    document.getElementById("chart-ruas").innerHTML = sortedRuas.map(([ruas, count]) => {
-      const pct = Math.round((count / maxRuas) * 100);
+    // Chart Ruas Bay Line
+    const ruasMap = {};
+    lineFaults.forEach(f => { ruasMap[f.bay] = (ruasMap[f.bay] || 0) + 1; });
+    const sortedRuas = Object.entries(ruasMap).sort((a, b) => b[1] - a[1]);
+    const maxR = sortedRuas.length ? sortedRuas[0][1] : 1;
+    document.getElementById("chart-ruas").innerHTML = sortedRuas.map(([bay, cnt]) => {
+      const pct = Math.round((cnt / maxR) * 100);
       return `
         <div class="bar-row">
-          <div class="bar-label"><span>${ruas}</span><span>${count} kejadian</span></div>
+          <div class="bar-label"><span>${bay}</span><span>${cnt}x</span></div>
           <div class="bar-track"><div class="bar-fill" style="width:${pct}%; background:var(--pln-cyan);"></div></div>
         </div>
       `;
-    }).join("") || "<p style='color:var(--muted);font-size:13px;'>Belum ada data gangguan.</p>";
+    }).join("");
 
-    // Open Faults Table
-    const openFaults = faultsData.filter(f => f.status === "OPEN");
-    document.getElementById("open-faults-body").innerHTML = openFaults.map(f => `
-      <tr>
-        <td>${f.tanggal}</td>
-        <td><strong>${f.ruas}</strong></td>
-        <td>${f.fasa}</td>
-        <td><span class="badge badge-warn">${f.penyebab}</span></td>
-        <td>${f.tindaklanjut}</td>
-        <td><span class="badge badge-open">OPEN</span></td>
-      </tr>
-    `).join("") || `<tr><td colspan="6" style="text-align:center;color:var(--muted);">Semua tindak lanjut gangguan berstatus CLOSE.</td></tr>`;
+    // Tabel Gabungan OPEN
+    const openRows = [];
+    lineFaults.filter(f => f.status.toLowerCase() === "open").forEach(f => {
+      openRows.push(`
+        <tr>
+          <td><span class="badge badge-info">Bay Line</span></td>
+          <td><strong>${f.bay}</strong><br><small>${f.tanggal}</small></td>
+          <td>${f.indikasi} (${f.penyebab})</td>
+          <td>${f.tl}</td>
+          <td>${f.pic}</td>
+          <td><span class="badge badge-open">Open</span></td>
+        </tr>
+      `);
+    });
+    pmoList.filter(p => p.status.toLowerCase() === "open").forEach(p => {
+      openRows.push(`
+        <tr>
+          <td><span class="badge badge-purple">Anomali PMO</span></td>
+          <td><strong>${p.peralatan}</strong></td>
+          <td>${p.anomali}</td>
+          <td>${p.tl !== "-" ? p.tl : p.analisis}</td>
+          <td>Har Proteksi / UPT</td>
+          <td><span class="badge badge-open">Open</span></td>
+        </tr>
+      `);
+    });
+    document.getElementById("open-items-body").innerHTML = openRows.join("") || `<tr><td colspan="6" style="text-align:center;">Tidak ada item Open.</td></tr>`;
   }
 
-  // RENDER FAULTS
-  function populateRuasOptions() {
-    const uniqueRuas = [...new Set([...linesData.map(l => l.nama), ...faultsData.map(f => f.ruas)])];
-    const filterSel = document.getElementById("filter-fault-ruas");
-    const currentFilter = filterSel.value;
-    filterSel.innerHTML = `<option value="">Semua Ruas / Bay</option>` + uniqueRuas.map(r => `<option value="${r}">${r}</option>`).join("");
-    filterSel.value = currentFilter;
-
-    document.getElementById("ruas-list-options").innerHTML = uniqueRuas.map(r => `<option value="${r}">`).join("");
-
-    const waSel = document.getElementById("wa-ruas");
-    waSel.innerHTML = linesData.map(l => `<option value="${l.nama} (${l.km} km)">${l.nama} (${l.km} km)</option>`).join("");
+  // BAY LINE FAULTS RENDER
+  function populateBayLineDropdown() {
+    const uniqueBays = [...new Set(lineFaults.map(f => f.bay))].sort();
+    const sel = document.getElementById("fl-ruas");
+    const cur = sel.value;
+    sel.innerHTML = `<option value="">Semua Bay Line (${uniqueBays.length} Ruas)</option>` + uniqueBays.map(b => `<option value="${b}">${b}</option>`).join("");
+    sel.value = cur;
   }
 
-  function renderFaults() {
-    const q = document.getElementById("filter-fault-search").value.toLowerCase();
-    const ruasF = document.getElementById("filter-fault-ruas").value;
-    const causeF = document.getElementById("filter-fault-cause").value;
-    const statusF = document.getElementById("filter-fault-status").value;
+  function renderLineFaults() {
+    const q = document.getElementById("fl-search").value.toLowerCase();
+    const bayF = document.getElementById("fl-ruas").value;
+    const causeF = document.getElementById("fl-penyebab").value;
+    const statusF = document.getElementById("fl-status").value;
 
-    const filtered = faultsData.filter(f => {
-      const matchQ = !q || f.ruas.toLowerCase().includes(q) || f.relai.toLowerCase().includes(q) || f.tindaklanjut.toLowerCase().includes(q);
-      const matchR = !ruasF || f.ruas === ruasF;
-      const matchC = !causeF || f.penyebab === causeF;
-      const matchS = !statusF || f.status === statusF;
-      return matchQ && matchR && matchC && matchS;
+    const filtered = lineFaults.filter(f => {
+      const mQ = !q || f.bay.toLowerCase().includes(q) || f.indikasi.toLowerCase().includes(q) || f.tl.toLowerCase().includes(q) || f.pic.toLowerCase().includes(q) || f.tanggal.toLowerCase().includes(q);
+      const mB = !bayF || f.bay === bayF;
+      const mC = !causeF || f.penyebab === causeF;
+      const mS = !statusF || f.status.toLowerCase() === statusF.toLowerCase();
+      return mQ && mB && mC && mS;
     });
 
-    document.getElementById("faults-table-body").innerHTML = filtered.map(f => `
+    document.getElementById("fl-count-label").innerText = `Menampilkan ${filtered.length} dari ${lineFaults.length} data`;
+    document.getElementById("line-faults-body").innerHTML = filtered.map(f => `
       <tr>
+        <td>${f.no}</td>
         <td style="white-space:nowrap;">${f.tanggal}</td>
-        <td><strong>${f.ruas}</strong></td>
-        <td>${f.fasa}</td>
-        <td>${f.relai}</td>
-        <td>${f.lokasi}</td>
-        <td><span class="badge badge-info">${f.penyebab}</span></td>
-        <td>${f.tindaklanjut}</td>
+        <td><strong>${f.bay}</strong></td>
+        <td>${f.indikasi}</td>
+        <td>${f.tl}</td>
+        <td style="white-space:nowrap;">${f.target}</td>
+        <td><span class="badge ${f.penyebab === 'Petir' ? 'badge-warn' : f.penyebab === 'Layangan' ? 'badge-info' : 'badge-purple'}">${f.penyebab}</span></td>
+        <td style="white-space:nowrap;">${f.pic}</td>
         <td>
-          <span class="badge ${f.status === 'OPEN' ? 'badge-open' : 'badge-close'}" style="cursor:pointer;" onclick="toggleFaultStatus(${f.id})" title="Klik untuk ubah status">
+          <span class="badge ${f.status.toLowerCase() === 'open' ? 'badge-open' : 'badge-close'}" style="cursor:pointer;" onclick="toggleLineStatus(${f.no})" title="Klik untuk ubah status">
             ${f.status}
           </span>
         </td>
         <td style="white-space:nowrap;">
-          <button class="btn btn-secondary btn-sm" onclick="editFault(${f.id})">✏️</button>
-          <button class="btn btn-danger btn-sm" onclick="deleteFault(${f.id})">🗑️</button>
+          <button class="btn btn-secondary btn-sm" onclick="editLineFault(${f.no})">✏️</button>
+          <button class="btn btn-danger btn-sm" onclick="deleteLineFault(${f.no})">🗑️</button>
         </td>
       </tr>
-    `).join("") || `<tr><td colspan="9" style="text-align:center;color:var(--muted);">Tidak ada data gangguan yang sesuai filter.</td></tr>`;
+    `).join("");
   }
 
-  function toggleFaultStatus(id) {
-    const item = faultsData.find(f => f.id === id);
+  function toggleLineStatus(no) {
+    const item = lineFaults.find(f => f.no === no);
     if (item) {
-      item.status = item.status === "OPEN" ? "CLOSE" : "OPEN";
-      saveStorage();
-      refreshAll();
+      item.status = item.status.toLowerCase() === "open" ? "Close" : "Open";
+      saveAll();
+      refreshUI();
     }
   }
 
-  function openFaultModal() {
-    document.getElementById("fault-modal-title").innerText = "Tambah Data Gangguan";
-    document.getElementById("fault-edit-id").value = "";
-    document.getElementById("f-tanggal").value = new Date().toISOString().slice(0, 16).replace("T", " ");
-    document.getElementById("f-ruas").value = "";
-    document.getElementById("f-fasa").value = "";
-    document.getElementById("f-relai").value = "";
-    document.getElementById("f-lokasi").value = "";
-    document.getElementById("f-penyebab").value = "Petir";
-    document.getElementById("f-status").value = "OPEN";
-    document.getElementById("f-tindaklanjut").value = "";
-    document.getElementById("fault-modal").classList.add("open");
+  function openLineFaultModal() {
+    document.getElementById("lf-modal-title").innerText = "Tambah Gangguan Bay Line";
+    document.getElementById("lf-edit-id").value = "";
+    document.getElementById("lf-tanggal").value = "";
+    document.getElementById("lf-bay").value = "Singkawang - Senggiring";
+    document.getElementById("lf-indikasi").value = "Linediff fasa RG; AR Sukses";
+    document.getElementById("lf-target").value = "M3 Desember";
+    document.getElementById("lf-penyebab").value = "Layangan";
+    document.getElementById("lf-pic").value = "Tim Razia";
+    document.getElementById("lf-status").value = "Open";
+    document.getElementById("lf-tl").value = "";
+    document.getElementById("lf-modal").classList.add("open");
   }
 
-  function editFault(id) {
-    const f = faultsData.find(item => item.id === id);
+  function editLineFault(no) {
+    const f = lineFaults.find(x => x.no === no);
     if (!f) return;
-    document.getElementById("fault-modal-title").innerText = "Edit Data Gangguan";
-    document.getElementById("fault-edit-id").value = f.id;
-    document.getElementById("f-tanggal").value = f.tanggal;
-    document.getElementById("f-ruas").value = f.ruas;
-    document.getElementById("f-fasa").value = f.fasa;
-    document.getElementById("f-relai").value = f.relai;
-    document.getElementById("f-lokasi").value = f.lokasi;
-    document.getElementById("f-penyebab").value = f.penyebab;
-    document.getElementById("f-status").value = f.status;
-    document.getElementById("f-tindaklanjut").value = f.tindaklanjut;
-    document.getElementById("fault-modal").classList.add("open");
+    document.getElementById("lf-modal-title").innerText = "Edit Gangguan Bay Line #" + no;
+    document.getElementById("lf-edit-id").value = no;
+    document.getElementById("lf-tanggal").value = f.tanggal;
+    document.getElementById("lf-bay").value = f.bay;
+    document.getElementById("lf-indikasi").value = f.indikasi;
+    document.getElementById("lf-target").value = f.target;
+    document.getElementById("lf-penyebab").value = f.penyebab;
+    document.getElementById("lf-pic").value = f.pic;
+    document.getElementById("lf-status").value = f.status;
+    document.getElementById("lf-tl").value = f.tl;
+    document.getElementById("lf-modal").classList.add("open");
   }
 
-  function closeFaultModal() {
-    document.getElementById("fault-modal").classList.remove("open");
-  }
+  function closeLineFaultModal() { document.getElementById("lf-modal").classList.remove("open"); }
 
-  function saveFault() {
-    const editId = document.getElementById("fault-edit-id").value;
-    const payload = {
-      id: editId ? Number(editId) : Date.now(),
-      tanggal: document.getElementById("f-tanggal").value.trim(),
-      ruas: document.getElementById("f-ruas").value.trim(),
-      fasa: document.getElementById("f-fasa").value.trim(),
-      relai: document.getElementById("f-relai").value.trim(),
-      lokasi: document.getElementById("f-lokasi").value.trim(),
-      penyebab: document.getElementById("f-penyebab").value,
-      status: document.getElementById("f-status").value,
-      tindaklanjut: document.getElementById("f-tindaklanjut").value.trim()
+  function saveLineFault() {
+    const editNo = document.getElementById("lf-edit-id").value;
+    const obj = {
+      no: editNo ? Number(editNo) : (lineFaults.length ? Math.max(...lineFaults.map(x => x.no)) + 1 : 1),
+      tanggal: document.getElementById("lf-tanggal").value.trim(),
+      bay: document.getElementById("lf-bay").value.trim(),
+      indikasi: document.getElementById("lf-indikasi").value.trim(),
+      tl: document.getElementById("lf-tl").value.trim(),
+      target: document.getElementById("lf-target").value.trim(),
+      penyebab: document.getElementById("lf-penyebab").value,
+      pic: document.getElementById("lf-pic").value.trim(),
+      status: document.getElementById("lf-status").value
     };
-
-    if (!payload.ruas || !payload.tanggal) {
-      alert("Tanggal dan Nama Ruas wajib diisi.");
-      return;
-    }
-
-    if (editId) {
-      const idx = faultsData.findIndex(f => f.id === Number(editId));
-      if (idx > -1) faultsData[idx] = payload;
+    if (!obj.tanggal || !obj.bay) { alert("Tanggal dan Bay Line wajib diisi."); return; }
+    if (editNo) {
+      const idx = lineFaults.findIndex(x => x.no === Number(editNo));
+      if (idx > -1) lineFaults[idx] = obj;
     } else {
-      faultsData.unshift(payload);
+      lineFaults.push(obj);
     }
-
-    saveStorage();
-    closeFaultModal();
-    refreshAll();
+    saveAll();
+    closeLineFaultModal();
+    refreshUI();
   }
 
-  function deleteFault(id) {
-    if (!confirm("Hapus catatan gangguan ini?")) return;
-    faultsData = faultsData.filter(f => f.id !== id);
-    saveStorage();
-    refreshAll();
+  function deleteLineFault(no) {
+    if (!confirm("Hapus catatan gangguan #" + no + "?")) return;
+    lineFaults = lineFaults.filter(x => x.no !== no);
+    saveAll();
+    refreshUI();
   }
 
-  // RENDER LINES
-  function renderLines() {
-    const q = document.getElementById("filter-line-search").value.toLowerCase();
-    const giF = document.getElementById("filter-line-gi").value;
+  function exportLineFaultsCSV() {
+    const headers = ["No", "Tanggal", "Bay Line", "Indikasi", "Tindak Lanjut Gangguan", "Target", "Penyebab", "PIC", "Status"];
+    const rows = [headers, ...lineFaults.map(f => [f.no, f.tanggal, f.bay, f.indikasi, f.tl, f.target, f.penyebab, f.pic, f.status])];
+    const csv = "data:text/csv;charset=utf-8," + rows.map(r => r.map(v => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\n");
+    const a = document.createElement("a");
+    a.href = encodeURI(csv);
+    a.download = "Monitoring_Gangguan_Bay_Line_ULTG_Singkawang_2026.csv";
+    a.click();
+  }
 
-    const filtered = linesData.filter(l => {
-      const matchQ = !q || l.nama.toLowerCase().includes(q) || l.m1.toLowerCase().includes(q) || l.m2.toLowerCase().includes(q);
-      const matchG = !giF || l.gi === giF;
-      return matchQ && matchG;
-    });
-
-    document.getElementById("lines-table-body").innerHTML = filtered.map(l => `
+  // BAY TRAFO RENDER
+  function renderTrafoFaults() {
+    document.getElementById("trafo-faults-body").innerHTML = trafoFaults.map(t => `
       <tr>
-        <td><span class="badge badge-info">${l.gi}</span></td>
-        <td><strong>${l.nama}</strong></td>
-        <td>${l.kv}</td>
-        <td>${l.km} km</td>
-        <td>${l.ct}</td>
-        <td><code>${l.z1}</code></td>
-        <td>${l.m1}</td>
-        <td>${l.m2}</td>
-        <td><button class="btn btn-danger btn-sm" onclick="deleteLine(${l.id})">🗑️</button></td>
+        <td>${t.no}</td>
+        <td style="white-space:pre-line;">${t.tanggal}</td>
+        <td><strong>${t.bay}</strong></td>
+        <td>${t.indikasi}</td>
+        <td>${t.tl}</td>
+        <td style="white-space:nowrap;">${t.target}</td>
+        <td>${t.penyebab}</td>
+        <td style="white-space:pre-line;">${t.pic}</td>
+        <td><span class="badge ${t.status.toLowerCase() === 'open' ? 'badge-open' : 'badge-close'}">${t.status}</span></td>
       </tr>
-    `).join("") || `<tr><td colspan="9" style="text-align:center;color:var(--muted);">Data ruas tidak ditemukan.</td></tr>`;
+    `).join("");
   }
 
-  function openLineModal() { document.getElementById("line-modal").classList.add("open"); }
-  function closeLineModal() { document.getElementById("line-modal").classList.remove("open"); }
-
-  function saveLine() {
-    const newLine = {
-      id: Date.now(),
-      gi: document.getElementById("l-gi").value,
-      nama: document.getElementById("l-nama").value.trim(),
-      kv: document.getElementById("l-kv").value,
-      km: parseFloat(document.getElementById("l-km").value) || 0,
-      ct: document.getElementById("l-ct").value.trim(),
-      z1: document.getElementById("l-z1").value.trim(),
-      m1: document.getElementById("l-m1").value.trim(),
-      m2: document.getElementById("l-m2").value.trim()
+  function openTrafoModal() { document.getElementById("tr-modal").classList.add("open"); }
+  function closeTrafoModal() { document.getElementById("tr-modal").classList.remove("open"); }
+  function saveTrafoFault() {
+    const obj = {
+      no: trafoFaults.length + 1,
+      tanggal: document.getElementById("tr-tanggal").value.trim(),
+      bay: document.getElementById("tr-bay").value.trim(),
+      indikasi: document.getElementById("tr-indikasi").value.trim(),
+      tl: document.getElementById("tr-tl").value.trim(),
+      target: document.getElementById("tr-target").value.trim(),
+      penyebab: document.getElementById("tr-penyebab").value.trim(),
+      pic: document.getElementById("tr-pic").value.trim(),
+      status: document.getElementById("tr-status").value
     };
-    if (!newLine.nama) { alert("Nama penghantar wajib diisi."); return; }
-    linesData.push(newLine);
-    saveStorage();
-    closeLineModal();
-    refreshAll();
+    if (!obj.bay) return;
+    trafoFaults.push(obj);
+    saveAll();
+    closeTrafoModal();
+    refreshUI();
   }
 
-  function deleteLine(id) {
-    if (!confirm("Hapus ruas ini dari database?")) return;
-    linesData = linesData.filter(l => l.id !== id);
-    saveStorage();
-    refreshAll();
+  // PMO RENDER
+  function renderPMO() {
+    const st = document.getElementById("pmo-status-filter").value;
+    const filtered = pmoList.filter(p => !st || p.status.toLowerCase() === st.toLowerCase());
+    document.getElementById("pmo-body").innerHTML = filtered.map(p => `
+      <tr>
+        <td>${p.no}</td>
+        <td><strong>${p.peralatan}</strong></td>
+        <td>${p.anomali}</td>
+        <td>${p.analisis}</td>
+        <td>${p.tl}</td>
+        <td>
+          <span class="badge ${p.status.toLowerCase() === 'open' ? 'badge-open' : 'badge-close'}" style="cursor:pointer;" onclick="togglePMOStatus(${p.no})" title="Klik untuk ubah status">
+            ${p.status}
+          </span>
+        </td>
+      </tr>
+    `).join("");
   }
 
-  // EXPORT CSV
-  function downloadCSV(filename, rows) {
-    const csvContent = "data:text/csv;charset=utf-8," + rows.map(r => r.map(v => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\n");
-    const link = document.createElement("a");
-    link.setAttribute("href", encodeURI(csvContent));
-    link.setAttribute("download", filename);
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+  function togglePMOStatus(no) {
+    const item = pmoList.find(p => p.no === no);
+    if (item) {
+      item.status = item.status.toLowerCase() === "open" ? "Close" : "Open";
+      saveAll();
+      refreshUI();
+    }
   }
 
-  function exportFaultsCSV() {
-    const headers = ["Tanggal", "Ruas", "Fasa", "Relai Kerja", "Lokasi", "Penyebab", "Status", "Tindak Lanjut"];
-    const rows = [headers, ...faultsData.map(f => [f.tanggal, f.ruas, f.fasa, f.relai, f.lokasi, f.penyebab, f.status, f.tindaklanjut])];
-    downloadCSV("Log_Gangguan_ULTG_Singkawang.csv", rows);
-  }
-
-  function exportLinesCSV() {
-    const headers = ["GI Pangkal", "Penghantar", "Tegangan", "Panjang (km)", "CT/CVT", "Z1", "Relai Main 1", "Relai Main 2"];
-    const rows = [headers, ...linesData.map(l => [l.gi, l.nama, l.kv, l.km, l.ct, l.z1, l.m1, l.m2])];
-    downloadCSV("Database_Ruas_ULTG_Singkawang.csv", rows);
-  }
-
-  // CALCULATORS & WA GENERATOR
+  // CALCULATORS & WA
   function calcSecondary() {
     const pri = parseFloat(document.getElementById("calc-ct-pri").value) || 1;
     const sec = parseFloat(document.getElementById("calc-ct-sec").value) || 5;
     const iPri = parseFloat(document.getElementById("calc-i-pri").value) || 0;
-    const iSec = (iPri * sec) / pri;
-    document.getElementById("calc-i-sec").value = iSec.toFixed(3) + " A Sekunder";
+    document.getElementById("calc-i-sec").value = ((iPri * sec) / pri).toFixed(3) + " A Sekunder";
   }
 
   function calcFaultLoc() {
     const xFault = parseFloat(document.getElementById("calc-x-fault").value) || 0;
     const x1 = parseFloat(document.getElementById("calc-x1-line").value) || 1;
-    const km = xFault / x1;
-    document.getElementById("calc-km-res").value = km.toFixed(2) + " km dari GI Pangkal";
+    document.getElementById("calc-km-res").value = (xFault / x1).toFixed(2) + " km dari GI Pangkal";
   }
 
   function generateWA() {
     const ruas = document.getElementById("wa-ruas").value;
     const waktu = document.getElementById("wa-waktu").value;
-    const fasa = document.getElementById("wa-fasa").value;
     const relai = document.getElementById("wa-relai").value;
     const km = document.getElementById("wa-km").value;
     const cuaca = document.getElementById("wa-cuaca").value;
-
-    const text = `*INFO GANGGUAN TRANSMISI*
+    document.getElementById("wa-output").innerText = `*INFO GANGGUAN TRANSMISI*
 *UIP3B KALIMANTAN - UPT PONTIANAK*
 *ULTG SINGKAWANG*
 
 *Penghantar:* ${ruas}
-*Waktu Trip:* ${waktu}
-*Fasa / Arus:* ${fasa}
+*Waktu Gangguan:* ${waktu}
 *Indikasi Relai:* ${relai}
-*Fault Locator:* ${km}
-*Cuaca / Vaisala:* ${cuaca}
+*Lokasi / Tower:* ${km}
+*Penyebab / PIC:* ${cuaca}
 
 *Tindak Lanjut:*
 - Koordinasi Dispatcher UP2B Kalbar & Operator GI terkait
 - Pengambilan rekaman gangguan (DFR/Relai) dua sisi
-- Persiapan penelusuran jalur (Ground Patrol)`;
-
-    document.getElementById("wa-output").innerText = text;
+- Persiapan penelusuran jalur / razia layangan`;
   }
 
   function copyWA() {
-    const text = document.getElementById("wa-output").innerText;
-    navigator.clipboard.writeText(text).then(() => alert("Laporan gangguan WhatsApp berhasil disalin!"));
+    navigator.clipboard.writeText(document.getElementById("wa-output").innerText).then(() => alert("Laporan WhatsApp disalin!"));
   }
 
-  function refreshAll() {
-    populateRuasOptions();
+  function refreshUI() {
+    populateBayLineDropdown();
     renderDashboard();
-    renderFaults();
-    renderLines();
+    renderLineFaults();
+    renderTrafoFaults();
+    renderPMO();
     calcSecondary();
     calcFaultLoc();
     generateWA();
   }
 
-  refreshAll();
+  refreshUI();
 </script>
 </body>
 </html>
